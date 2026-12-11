@@ -99,18 +99,12 @@ Everything profiled for Roku is published on APIs.io rather than in this reposit
 - [Roku Subscription API](https://apis.io/apis/roku/roku-subscription-api/) — Subscription lifecycle management
 - [Roku Users API](https://apis.io/apis/roku/roku-users-api/) — The users API from Roku — 4 operation(s) for users.
 - [Roku Validation API](https://apis.io/apis/roku/roku-validation-api/) — Transaction and refund validation
-- [Roku Async API](https://apis.io/apis/roku/roku-async-api-api/) — The Async API API from Roku — 3 operation(s) for async api.
-- [Roku Service Accounts API](https://apis.io/apis/roku/roku-service-accounts-api/) — The Service Accounts API from Roku — 1 operation(s) for service accounts.
+- [Roku Async API](https://apis.io/apis/roku/roku-async-api-api/) — The Async API API from Roku, for async api.
+- [Roku Service Accounts API](https://apis.io/apis/roku/roku-service-accounts-api/) — The Service Accounts API from Roku, for service accounts.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/roku/](https://apis.io/graphqls/roku/roku-graphql/)
 
 #### Agentic access (1)
 
@@ -118,7 +112,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Roku Agentic Access](https://apis.io/agentic-access/roku/roku-agentic-access/)
 
-#### JSON Schema (58)
+#### JSON Schema (92)
 
 The data models the API reads and writes.
 
@@ -147,7 +141,7 @@ The data models the API reads and writes.
 - [GroupRoleOut](https://apis.io/schemas/roku/nabu-cloud-group-role-out/)
 - [GroupUpdate](https://apis.io/schemas/roku/nabu-cloud-group-update/)
 - [IceServer](https://apis.io/schemas/roku/nabu-cloud-ice-server/)
-- …and 33 more published on APIs.io
+- …and 67 more published on APIs.io
 
 #### JSON Structure (58)
 
@@ -180,10 +174,11 @@ Data models expressed in JSON Structure.
 - [Nabu Cloud Ice Server Structure](https://apis.io/json-structure/roku/nabu-cloud-ice-server-structure/)
 - …and 33 more published on APIs.io
 
-#### JSON-LD (4)
+#### JSON-LD (5)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Roku Context](https://apis.io/jsonld/roku/roku-context/)
 - [Roku External Control Protocol Context](https://apis.io/jsonld/roku/roku-external-control-protocol-context/)
 - [Roku Nabu Cloud Context](https://apis.io/jsonld/roku/roku-nabu-cloud-context/)
 - [Roku Pay Web Services Context](https://apis.io/jsonld/roku/roku-pay-web-services-context/)
@@ -236,11 +231,12 @@ Postman and Open Collection request collections.
 - [Roku External Control Protocol (ECP) Apps users API](https://apis.io/collections/roku/open-roku-users-api/)
 - [Roku External Control Protocol (ECP) Apps Validation API](https://apis.io/collections/roku/open-roku-validation-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Roku — jsonschema rules](https://apis.io/rules/roku/roku-jsonschema-spectral-rules/)
+- [Roku API Rules](https://apis.io/rules/roku/roku-rules/)
 - [Roku API Rules](https://apis.io/rules/roku/roku-spectral-rules/)
 
 #### Security (3)
@@ -276,26 +272,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.roku.com)
 - [Documentation](https://developer.roku.com/docs)
 - [Getting started](https://developer.roku.com/en-gb/docs/get-started/getting-started.md)
-- [Support](https://developer.roku.com/en-gb/support)
+- [Sign up](https://my.roku.com/signup)
+- [Support](https://support.roku.com)
 - [Blog](https://www.roku.com/blog)
-- [Terms of service](https://developer.roku.com/en-gb/docs/developer-program/agreements/registered-developer-agreement.md)
+- [Security](https://www.roku.com/about/security)
 - [Privacy policy](https://docs.roku.com/published/userprivacypolicy/en/us)
 - [GitHub](https://github.com/rokudev)
 
 ## API Evangelist rating
 
-**Kin Score 37.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
-| Contract quality | 47.0 |
+| Discoverability | 58.9 |
+| Contract quality | 52.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 59.5 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -305,8 +302,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -318,6 +315,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
